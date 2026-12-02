@@ -2,3 +2,4 @@
 aiclub_members.csv
 __pycache__/
 *.pyc
+.vercel
